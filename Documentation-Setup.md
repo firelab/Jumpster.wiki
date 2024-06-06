@@ -14,3 +14,11 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh
 
 
 source ~/.nvm/nvm.sh
+
+
+nvm install 22.2.0
+
+
+nvm use 22.2.0
+
+
