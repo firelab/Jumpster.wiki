@@ -1,1 +1,11 @@
-Welcome to the Jumpster wiki!
+Start: 
+
+##### Install nvm because With this tool you can utilize any version of node, side by side on the same machine. Allows for upgrade from node 10.19 which is deprecated on ubuntu. 
+
+
+Sudo apt install curl 
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh
+
+
+
+##### 
