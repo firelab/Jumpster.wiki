@@ -10,4 +10,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh
 
 
 
-##### 
+##### Source the shell script 
+
+
+source ~/.nvm/nvm.sh
