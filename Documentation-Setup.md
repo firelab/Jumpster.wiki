@@ -23,7 +23,7 @@ nvm use 22.2.0
 
 
 
-#####
+#####    - Once you have created a react app -
 
 npm install express mongoose cors
 
