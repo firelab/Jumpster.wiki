@@ -22,3 +22,8 @@ nvm install 22.2.0
 nvm use 22.2.0
 
 
+
+#####
+
+npm install express mongoose cors
+
