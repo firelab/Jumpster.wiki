@@ -6,7 +6,7 @@ Start:
 Sudo apt install curl 
 
 
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
 
 
 
